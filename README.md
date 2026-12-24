@@ -2,14 +2,13 @@
 Aspring Data Analyst || Python || SQl || Excel || Power BI
 
 Email Me 👉 ✉️ bhativicky610@gmail.com For Collaboration and Projects. 
-
-🔭 I’m currently working on: Data Analysis and Excel Dashboard
-🌱 I’m currently learning: SQL, Python, Pandas ,and Numpy
-👯 I’m looking to collaborate on: Data analytics Projects
-🤔 I’m looking for help with: Advanced SQL and Power BI
-💬 Ask me about: Excel , Python ,and Data Visualization
-📫 How to reach me: bhativicky610@gmail.com
-😄 Pronouns: He/Him
+1. I’m currently working on: Data Analysis and Excel Dashboard
+2. 🌱 I’m currently learning: SQL, Python, Pandas ,and Numpy
+3. 👯 I’m looking to collaborate on: Data analytics Projects
+4. 🤔 I’m looking for help with: Advanced SQL and Power BI
+5. 💬 Ask me about: Excel , Python ,and Data Visualization
+6. 📫 How to reach me: bhativicky610@gmail.com
+7. 😄 Pronouns: He/Him
 ⚡ Fun fact: I Love turning raw data into meaningful insights
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vicky_bhati_5242) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@vicky_bhati_5242) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhativicky610@gmail.com) 
